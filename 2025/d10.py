@@ -1,7 +1,7 @@
 import util
 import time
 import numpy as np
-lines = util.parse('test.txt')
+lines = util.parse('d10.txt')
 
 def press_button(btns, last_press_idx, cur_press, expect_ind, cur_ind, seen_ind, res):
     # if len(cur_press) > 5:
